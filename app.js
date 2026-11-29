@@ -17,23 +17,41 @@ const ME = {
   stickers: [["Dean’s Lister", "Manifesting"], ["FOP Team Leader", "5 members"], ["Still Learning"], ["Sana pumasa"]]
     
 };
-const TYPES = ["All", "Coursework", "Team projects", "Hackathons"];
+const TYPES = ["All", "Coursework"];
 const PROJECTS = [
-  { id: "studysync", code: "CS 390", type: "Team projects", title: "StudySync", term: "Sem 1, Year 3", grade: "A", sum: "Matches classmates into study groups by course and free time",
-    built: "Our Software Engineering class had to ship a real product. We built a web app where students list their courses and free hours, and it suggests groups of three to five.", learned: "User testing early. Our first matching screen confused everyone, so we rebuilt it twice.",
-    tools: "React, Firebase, Figma", team: "Team of four, I led the front end", out: "Piloted with 90 students across two sections", remark: "Great user testing. Next time, write the tests first!" },
-  { id: "campusloop", code: "HACK", type: "Hackathons", title: "CampusLoop", term: "Hack the Campus 2026", grade: "2nd", sum: "Live shuttle tracker built in 24 hours",
-    built: "A phone-friendly map that shows where each campus shuttle is and how full it is, using a simulated GPS feed we wrote for the demo.", learned: "Scoping. We cut four features and the demo got better for it.",
-    tools: "JavaScript, Leaflet, Node.js", team: "Team of three", out: "Runner-up out of 31 teams", remark: "Clear demo, confident pitch. Real GPS next!" },
-  { id: "pixelpantry", code: "CS 250", type: "Coursework", title: "Pixel Pantry", term: "Sem 2, Year 2", grade: "A+", sum: "Recipe scaler that rewrites quantities as you change servings",
-    built: "A web development assignment that I kept improving after the deadline. Type a serving count and every ingredient converts, including fractions and unit swaps.", learned: "Plain JavaScript state is fine until it isn’t, which is when I picked up React.",
-    tools: "HTML, CSS, JavaScript", team: "Solo", out: "Top mark in a section of 40", remark: "Went beyond the brief. Lovely fractions logic." },
-  { id: "sleeplab", code: "STAT 201", type: "Coursework", title: "Sleep Lab", term: "Sem 1, Year 2", grade: "A-", sum: "Survey of 120 classmates on sleep and screen time, visualised",
-    built: "I designed the survey, cleaned the responses, and built an interactive scatter plot where you can filter by year level and bedtime.", learned: "Messy data takes longer than charts. Most of my week went into cleaning.",
-    tools: "Python, pandas, D3", team: "Pair project", out: "Shown at the department poster day", remark: "Strong visuals. Be careful claiming cause from correlation." },
-  { id: "gradebook", code: "CS 210", type: "Coursework", title: "Gradebook CLI", term: "Sem 2, Year 1", grade: "A", sum: "Command-line tool that predicts the grade you need on finals",
-    built: "My first project that wasn’t homework. Enter your scores and weights, and it tells you what you need on the final to hit a target grade.", learned: "Writing something for myself first. I still use it every term.",
-    tools: "Python", team: "Solo", out: "Shared with my section, used by about 25 classmates", remark: "Useful and tidy. Add input checks." }
+  {
+    id: "loadtopup", code: "FOP", type: "Coursework",
+    title: "Automatic Load Top-Up", term: "Sem 1st, Year 1", grade: "A",
+    sum: "Adds bonus load automatically based on the amount and the network",
+    built: "A C# program that takes the amount of load a user buys and works out the extra amount to add. The bonus changes depending on the amount loaded and the type of network.",
+    learned: "Using conditions and clean logic to handle many amount and network combinations.",
+    tools: "C#",
+    team: "Solo",
+    out: "TODO: result or outcome",
+    remark: "TODO: lecturer's feedback"
+  },
+  {
+    id: "warehouse", Class: "FOP", type: "Coursework",
+    title: "Warehouse System", term: "Sem 1st, Year 1", grade: "A",
+    sum: "Role-based system for managing products, stock and orders",
+    built: "A C# system with three logins. Warehouse staff add products and stock. Users order from available stock, which reduces the quantity. Admins manage user accounts and view all users, products and orders. Everything is stored in memory.",
+    learned: "Input validation: no spaces in usernames or passwords, no duplicate or blank products, and no negative quantities.",
+    tools: "C#",
+    team: "Group (Team Leader)",
+    out: "TODO: result or outcome",
+    remark: "TODO: lecturer's feedback"
+  },
+  {
+    id: "phspots", Class: "ITC", type: "Coursework",
+    title: "Beautiful Spots in the Philippines", term: "Sem 1st, Year 1", grade: "A",
+    sum: "Website showcasing 5 beautiful places in the Philippines",
+    built: "A website featuring five beautiful spots in the Philippines, with photos and videos for each one.",
+    learned: "Structuring a multi-section page and embedding images and video.",
+    tools: "HTML",
+    team: "Solo",
+    out: "TODO: result or outcome",
+    remark: "TODO: lecturer's feedback"
+  }
 ];
 
 function Barcode({ text }) {
