@@ -2,7 +2,7 @@ const { useState, useEffect } = React;
 const html = htm.bind(React.createElement);
 
 const ME = {
-  first: "Ramases", last: "Catangay", initials: "RC",
+  first: "Ramases", last: "Catangay", initials: "RAM",
   school: "Adamson University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
   email: "ramases.catangay@adamson.edu.ph", github: "https://github.com/RamasesCatangay",
   toolbox: ["JavaScript", "React", "Python", "C#", "Git", "HTML", "CSS" ],
