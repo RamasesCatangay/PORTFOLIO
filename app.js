@@ -4,7 +4,7 @@ const html = htm.bind(React.createElement);
 const ME = {
   first: "Ramases", last: "Catangay", initials: "RC",
   school: "ADAMSOM University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
-  email: "ranases.catangay@adamson.edu.ph", github: "https://github.com/",
+  email: "ramases.catangay@adamson.edu.ph", github: "https://github.com/RamasesCatangay",
   toolbox: ["JavaScript", "React", "Python", "C#", "Git", "HTML", "CSS" ],
   enrolled: ["FOP Lab", "FOP Lec", "ITC Lab", "ITC Lec", "DLC Lab"],
   about: [
@@ -27,8 +27,7 @@ const PROJECTS = [
     learned: "Using conditions and clean logic to handle many amount and network combinations.",
     tools: "C#",
     team: "Solo",
-    out: "TODO: result or outcome",
-    remark: "TODO: lecturer's feedback"
+    remark: "Good"
   },
   {
     id: "warehouse", Class: "FOP", type: "Coursework",
@@ -38,8 +37,7 @@ const PROJECTS = [
     learned: "Input validation: no spaces in usernames or passwords, no duplicate or blank products, and no negative quantities.",
     tools: "C#",
     team: "Group (Team Leader)",
-    out: "TODO: result or outcome",
-    remark: "TODO: lecturer's feedback"
+    remark: "Clean the code, hard to read"
   },
   {
     id: "phspots", Class: "ITC", type: "Coursework",
@@ -49,8 +47,7 @@ const PROJECTS = [
     learned: "Structuring a multi-section page and embedding images and video.",
     tools: "HTML",
     team: "Solo",
-    out: "TODO: result or outcome",
-    remark: "TODO: lecturer's feedback"
+    remark: "Great"
   }
 ];
 
