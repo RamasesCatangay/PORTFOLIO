@@ -3,7 +3,7 @@ const html = htm.bind(React.createElement);
 
 const ME = {
   first: "Ramases", last: "Catangay", initials: "RC",
-  school: "ADAMSON University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
+  school: "Adamson University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
   email: "ramases.catangay@adamson.edu.ph", github: "https://github.com/RamasesCatangay",
   toolbox: ["JavaScript", "React", "Python", "C#", "Git", "HTML", "CSS" ],
   enrolled: ["FOP Lab", "FOP Lec", "ITC Lab", "ITC Lec", "DLC Lab"],
@@ -12,7 +12,7 @@ const ME = {
   ],
   timeline: [
     ["BS Information Technology, Adamson University", "2026 to 2030"],
-    ["STEM Strand, Paco Catholic High School", "2023 to 2026."]
+    ["STEM Strand, Paco Catholic High School", "2024 to 2026."]
   ],
   stickers: [["Dean’s Lister", "Manifesting"], ["FOP Team Leader", "5 members"], ["Still Learning"], ["Sana pumasa"]]
     
