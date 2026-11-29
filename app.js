@@ -3,7 +3,7 @@ const html = htm.bind(React.createElement);
 
 const ME = {
   first: "Ramases", last: "Catangay", initials: "RC",
-  school: "ADAMSOM University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
+  school: "ADAMSON University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
   email: "ramases.catangay@adamson.edu.ph", github: "https://github.com/RamasesCatangay",
   toolbox: ["JavaScript", "React", "Python", "C#", "Git", "HTML", "CSS" ],
   enrolled: ["FOP Lab", "FOP Lec", "ITC Lab", "ITC Lec", "DLC Lab"],
@@ -11,7 +11,7 @@ const ME = {
     "I am an Information Technology student building foundational skills in programming and front-end web development. I enjoy turning ideas into simple, working pages and programs using HTML, CSS, JavaScript, and C#, while learning how clean structure and readable code make software easier to maintain. Right now, I am focused on strengthening my problem-solving habits, practicing version control, and documenting what I build as I grow."
   ],
   timeline: [
-    ["BS Information Technology, Adamsom University", "2026 to 2030"],
+    ["BS Information Technology, Adamson University", "2026 to 2030"],
     ["STEM Strand, Paco Catholic High School", "2023 to 2026."]
   ],
   stickers: [["Dean’s Lister", "Manifesting"], ["FOP Team Leader", "5 members"], ["Still Learning"], ["Sana pumasa"]]
@@ -161,7 +161,7 @@ function Contact() {
   };
   return html`<section id="contact" class="contact" aria-labelledby="c">
     <h2 id="c">Hire me for summer 2027</h2>
-    <p>I’m applying for front-end and full-stack internships. Send me a message and I’ll reply within two days.</p>
+    <p>I’m applying for full-stack internships. Send me a message and I’ll reply within two days.</p>
     <div class="row">
       <a class="btn" href=${"mailto:" + ME.email}>Email me</a>
       <button class="btn o" onClick=${copy}>Copy email address</button>
