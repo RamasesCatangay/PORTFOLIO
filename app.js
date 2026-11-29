@@ -14,7 +14,8 @@ const ME = {
     ["BS Information Technology, Adamsom University", "2026 to 2030"],
     ["STEM Strand, Paco Catholic High School", "2023 to 2026."]
   ],
-  stickers: [["Dean’s Lister", "Manifesting"], ["CS Society web lead", "Rebuilt the club site, 300 members"], ["Peer tutor, CS 101", "Weekly sessions for 14 students"], ["Hack the Campus 2026", "Runner-up, team of three"]]
+  stickers: [["Dean’s Lister", "Manifesting"], ["FOP Team Leader", "5 members"], ["Still Learning"], ["Sana pumasa"]]
+    
 };
 const TYPES = ["All", "Coursework", "Team projects", "Hackathons"];
 const PROJECTS = [
