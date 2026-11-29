@@ -1,20 +1,18 @@
 const { useState, useEffect } = React;
 const html = htm.bind(React.createElement);
 
-/* ---- Edit this block with your own details ---- */
 const ME = {
-  first: "Noa", last: "Reyes", initials: "NR",
-  school: "Northbridge University", program: "BS Computer Science", year: "Year 3, Section B", id: "2023-04817", valid: "May 2027",
-  email: "noa.reyes@northbridge.edu", github: "https://github.com/",
-  toolbox: ["JavaScript", "React", "Python", "SQL", "Git", "Figma"],
-  enrolled: ["Algorithms", "Databases", "Human–Computer Interaction", "Operating Systems"],
+  first: "Ramases", last: "Catangay", initials: "RC",
+  school: "ADAMSOM University", program: "BS in Information Technology", year: "Year 1, BLOCK 101", id: "202610300", valid: "May 2030",
+  email: "ranases.catangay@adamson.edu.ph", github: "https://github.com/",
+  toolbox: ["JavaScript", "React", "Python", "C#", "Git", "HTML", "CSS" ],
+  enrolled: ["FOP Lab", "FOP Lec", "ITC Lab", "ITC Lec", "DLC Lab"],
   about: [
-    "I’m a third-year computer science student who likes the moment a classroom assignment turns into something a real person uses. My capstone-style projects usually start with a classmate saying, “I wish this existed.”",
-    "I’m strongest in front-end work with React, and I’m getting more comfortable with databases and back-end logic. I tutor first-years in CS 101, which taught me more about explaining code than any lecture did."
+    "I am an Information Technology student building foundational skills in programming and front-end web development. I enjoy turning ideas into simple, working pages and programs using HTML, CSS, JavaScript, and C#, while learning how clean structure and readable code make software easier to maintain. Right now, I am focused on strengthening my problem-solving habits, practicing version control, and documenting what I build as I grow."
   ],
   timeline: [
-    ["BS Computer Science, Northbridge University", "2023 to 2027 (expected). GPA 3.82, Dean’s List four semesters."],
-    ["STEM Strand, Lakeview Science High School", "2021 to 2023. Graduated with honors; robotics club captain."]
+    ["BS Information Technology, Adamsom University", "2026 to 2030"],
+    ["STEM Strand, Paco Catholic High School", "2023 to 2026."]
   ],
   stickers: [["Dean’s Lister", "Four semesters in a row"], ["CS Society web lead", "Rebuilt the club site, 300 members"], ["Peer tutor, CS 101", "Weekly sessions for 14 students"], ["Hack the Campus 2026", "Runner-up, team of three"]]
 };
