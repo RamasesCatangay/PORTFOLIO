@@ -14,7 +14,7 @@ const ME = {
     ["BS Information Technology, Adamsom University", "2026 to 2030"],
     ["STEM Strand, Paco Catholic High School", "2023 to 2026."]
   ],
-  stickers: [["Dean’s Lister", "Four semesters in a row"], ["CS Society web lead", "Rebuilt the club site, 300 members"], ["Peer tutor, CS 101", "Weekly sessions for 14 students"], ["Hack the Campus 2026", "Runner-up, team of three"]]
+  stickers: [["Dean’s Lister", "Manifesting"], ["CS Society web lead", "Rebuilt the club site, 300 members"], ["Peer tutor, CS 101", "Weekly sessions for 14 students"], ["Hack the Campus 2026", "Runner-up, team of three"]]
 };
 const TYPES = ["All", "Coursework", "Team projects", "Hackathons"];
 const PROJECTS = [
@@ -66,7 +66,7 @@ function IdCard() {
         <div class="face back" aria-hidden=${!flip}>
           <h3>Toolbox</h3>
           <ul>${ME.toolbox.map((t) => html`<li key=${t}>${t}</li>`)}</ul>
-          <p>Valid through ${ME.valid}. If found, please return to the Computer Science office.</p>
+          <p>Valid through ${ME.valid}. If found, please return to the Information Technology office.</p>
           <${Barcode} text=${ME.email} />
         </div>
       </button>
@@ -79,8 +79,8 @@ function Hero() {
   return html`<header class="hero">
     <div>
       <h1 class="name">${ME.first}<br/>${ME.last}</h1>
-      <p class="lede">Third-year CS student who turns class assignments into <mark>things people actually use.</mark></p>
-      <p class="seek">Looking for a front-end internship, summer 2027.</p>
+      <p class="lede">First-year IT student who turns class assignments into <mark>things people actually use.</mark></p>
+      <p class="seek">Looking for a internship, summer 2027.</p>
     </div>
     <${IdCard} />
   </header>`;
